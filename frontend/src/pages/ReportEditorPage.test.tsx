@@ -5,6 +5,7 @@ import { AuthProvider } from '../auth/AuthContext';
 import { api, ApiError } from '../lib/api';
 import { reportEditorApi } from '../lib/reportEditor';
 import type { EditorReport } from '../lib/reportEditor';
+import { sharingApi } from '../lib/sharing';
 import { ReportEditorPage } from './ReportEditorPage';
 
 const profile={sha256:'a'.repeat(64),parser_version:'trace-csv-v1',encoding:'UTF-8',delimiter:',',physical_lines:3,header_line_end:1,total_records:2,known_records:2,readable_rows:2,unreadable_rows:0,unparsed_lines:0,error_count:0,analysis_ready:true,missing_policy:'Empty cells',inference_scope:'All rows',columns:[
@@ -17,6 +18,7 @@ function mount(){return render(<MemoryRouter initialEntries={['/app/reports/r']}
 beforeEach(()=>{
   vi.spyOn(api,'me').mockResolvedValue({id:'u',name:'Ava',email:'ava@example.com',email_verified:true});
   vi.spyOn(reportEditorApi,'load').mockResolvedValue(structuredClone(initial));
+  vi.spyOn(sharingApi,'list').mockResolvedValue([]);
   vi.spyOn(window,'confirm').mockReturnValue(true);
 });
 it('adds all four types, reorders, saves global filters, and evaluates the saved revision',async()=>{
