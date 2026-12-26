@@ -1,3 +1,24 @@
+# Trace
+
+Upload a CSV, build a report, and share it. Every number comes with a receipt showing the filters, SQL and rows behind it.
+
+<!-- Add a screenshot of the report editor here -->
+
+## Features
+
+- **CSV checks:** detects column types and records bad rows instead of silently dropping them
+- **Explainable results:** each metric, chart and table has a calculation receipt
+- **Safe sharing:** links open a frozen, read-only snapshot, and can expire or be revoked
+- **Accounts:** email sign-up with verification, plus optional Google and GitHub sign-in
+
+## Tech stack
+
+FastAPI, DuckDB, PostgreSQL, SQLAlchemy, Alembic, React 19, TypeScript, Vite, Docker
+
+Tested with pytest, Vitest and Playwright.
+
+---
+
 # How my report builder works
 
 Trace turns a CSV file into a report you can understand and trust. It does more than show numbers: it helps you see what is in your data, how each result was calculated, and what someone can access when you share a report.
