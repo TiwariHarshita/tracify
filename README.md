@@ -2,7 +2,7 @@
 
 Upload a CSV, build a report, and share it. Every number comes with a receipt showing the filters, SQL and rows behind it.
 
-<!-- Add a screenshot of the report editor here -->
+![Shared Trace report with a bar chart, a total and expandable calculation details](trace-report.png)
 
 ## Features
 
@@ -10,6 +10,14 @@ Upload a CSV, build a report, and share it. Every number comes with a receipt sh
 - **Explainable results:** each metric, chart and table has a calculation receipt
 - **Safe sharing:** links open a frozen, read-only snapshot, and can expire or be revoked
 - **Accounts:** email sign-up with verification, plus optional Google and GitHub sign-in
+
+## Building a report
+
+Add charts, metrics, tables and notes, then save and calculate.
+
+![Trace report builder with filter options and a chart block](trace-editor.png)
+
+*Screenshots use the public restaurant tips sample.*
 
 ## Tech stack
 
